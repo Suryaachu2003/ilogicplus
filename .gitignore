@@ -1,0 +1,6 @@
+# Gemini temporary files
+.gemini/
+
+# System files
+.DS_Store
+Thumbs.db
